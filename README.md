@@ -1,5 +1,5 @@
 # llm-archives
-
+I know we shouldn't just be saying the model did well with this task but the model did genuinely do well with this task. It identified the many, many people referenced in this article. It separted Political figures, journalists/media, celebrities, and referenced but unidentified individuals. I will say that it did error in the places in which it placed some individuals. Like it put Kilmar Abrego Garcia, Norman Rockwell, and Frank Sinatra under political figures and politicians. I would move all of them to the "celebrities & others" section. In terms of using this for The New Yorker, this would be a good step in creating the web/map of people and organizations in articles. All that would be left would be to maybe make this more visual and also group people/organizations together. 
 ### Instructions
 
 Click the "Use this template" button for this repository and choose "Create a new repository". You can give it the same name (llm-archives).
